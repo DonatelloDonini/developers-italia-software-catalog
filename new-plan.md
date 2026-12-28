@@ -557,7 +557,7 @@ Obiettivo: un server [MCP](https://modelcontextprotocol.io) che permetta a un as
 | B1 | `vitalityScore` mai indicizzato (verificato in produzione: l'ordinamento dà errore) | ✅ mapping in Fase 2 (l'ordinamento funziona); valori dalla vitalità in Fase 4 |
 | B2 | ~~Documenti orfani nell'indice~~: non è un problema, Searchyll ricrea l'indice ogni notte | — (l'indexer nuovo crea anch'esso un indice per giro) |
 | B3 | Refuso `indendedAudience` | Fase 5 |
-| B4 | Refuso `localizedName` | Fase 5 |
+| B4 | Refuso `localizedName` | ✅ Fase 5 |
 | B5 | Refuso `ammninistrazioni` | Non si porta: sostituito dalla sezione PA (Fase 5) |
 | B6 | Link all'OAS rinominato | Avvisare i maintainer del sito / `_data/apis.yml` |
 | B7 | Indice misto pagine/software | Fase 2, mappings dedicati |

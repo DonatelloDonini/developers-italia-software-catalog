@@ -116,7 +116,7 @@ function buildSort(sortBy: string) {
 function buildSearchFields() {
   return [
     'publiccode.name^3',
-    `publiccode.description.${LANG}.localizedName^3`,
+    `publiccode.description.${LANG}.localisedName^3`,
     `publiccode.description.${LANG}.shortDescription^2`,
     `publiccode.description.${LANG}.longDescription`,
     `publiccode.description.${LANG}.features`,
